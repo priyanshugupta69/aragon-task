@@ -1,0 +1,1 @@
+{"root":["./src/app.ts","./src/config.ts","./src/server.ts","./src/controller/basecontroller.ts","./src/middleware/asynchandler.ts","./src/routes/routes.ts"],"version":"6.0.3"}
